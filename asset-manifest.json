@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/movie-central/static/css/main.4bd66061.css",
+    "main.js": "/movie-central/static/js/main.a6818fa1.js",
+    "static/media/boxicons.svg": "/movie-central/static/media/boxicons.045b05bf2dc119267a90.svg",
+    "static/media/footer-bg.jpg": "/movie-central/static/media/footer-bg.67e95f05e76a8cebf7e2.jpg",
+    "static/media/boxicons.eot": "/movie-central/static/media/boxicons.092b78589f3f53e60030.eot",
+    "static/media/boxicons.woff": "/movie-central/static/media/boxicons.0f4528cf3c75a4b361c0.woff",
+    "static/media/boxicons.ttf": "/movie-central/static/media/boxicons.cbd149c55e2396cb52e7.ttf",
+    "static/media/boxicons.woff2": "/movie-central/static/media/boxicons.8d765747a5588f36ff61.woff2",
+    "index.html": "/movie-central/index.html",
+    "main.4bd66061.css.map": "/movie-central/static/css/main.4bd66061.css.map",
+    "main.a6818fa1.js.map": "/movie-central/static/js/main.a6818fa1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4bd66061.css",
+    "static/js/main.a6818fa1.js"
+  ]
+}
